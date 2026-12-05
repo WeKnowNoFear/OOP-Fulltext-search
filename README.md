@@ -2,6 +2,8 @@
 
 Учебный проект на C++17, реализующий полнотекстовый поиск по коллекции текстовых документов на русском и английском языках.
 
+Репозиторий проекта: [WeKnowNoFear/OOP-Fulltext-search.](https://github.com/WeKnowNoFear/OOP-Fulltext-search)
+
 Система индексирует содержимое файлов TXT, приводит словоформы к начальной форме с помощью UDPipe, сохраняет документы и поисковый индекс в SQLite и возвращает результаты, упорядоченные по релевантности. Доступны консольная и графическая версии приложения.
 
 ## Возможности
@@ -93,11 +95,9 @@ sudo apt install build-essential pkg-config libsqlite3-dev curl unzip qt6-base-d
 После создания публичного или приватного репозитория GitHub клонируйте его:
 
 ```bash
-git clone https://github.com/<GITHUB-USER>/<REPOSITORY>.git
-cd <REPOSITORY>
+git clone https://github.com/WeKnowNoFear/OOP-Fulltext-search.git
+cd OOP-Fulltext-search
 ```
-
-Вместо `<GITHUB-USER>` и `<REPOSITORY>` укажите имя пользователя и название репозитория.
 
 ## Установка UDPipe и языковых моделей
 
