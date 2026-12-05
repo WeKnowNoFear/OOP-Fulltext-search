@@ -1,0 +1,20 @@
+A search engine helps users find relevant information
+inside a large collection of documents. It usually
+contains several components responsible for document
+processing, indexing, query execution, and ranking.
+
+During indexing, documents are processed and words
+are extracted from their contents. The resulting
+index allows the search engine to locate documents
+without examining every document for each query.
+
+A user enters a search query containing one or
+more words. The search engine analyzes the query
+and retrieves documents that contain matching terms.
+
+Search results are sorted according to relevance.
+The ranking algorithm estimates how closely each
+document matches the user's search request.
+
+Modern search systems can work with millions
+of documents and complex search queries.

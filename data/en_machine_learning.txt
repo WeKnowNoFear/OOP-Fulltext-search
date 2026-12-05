@@ -1,0 +1,7 @@
+Machine Learning and Dataset Preparation
+
+Machine learning builds models that discover patterns from examples. In supervised learning, every training object has a known target label. Classification predicts a category, while regression predicts a numeric value. Unsupervised learning starts without target labels and attempts to discover groups or hidden structure in the data.
+
+Model quality depends heavily on dataset preparation. Missing values, duplicate records, class imbalance, and incorrect labels can reduce performance. A dataset is commonly divided into training, validation, and test subsets. The test subset should be kept separate during model selection and used for a final estimate of performance on unseen examples.
+
+Classification metrics include accuracy, precision, recall, the F1 score, and a confusion matrix. Accuracy can be misleading when one class is much more common than another. Overfitting occurs when a model memorizes training examples and fails to generalize. Regularization, cross-validation, and diverse training data can improve generalization and make model evaluation more trustworthy.

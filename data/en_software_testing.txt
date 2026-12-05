@@ -1,0 +1,7 @@
+Software Testing and Quality Assurance
+
+Software testing helps reveal defects before an application reaches its users. Unit tests check small pieces of code, such as a function or class. Integration tests verify that several components work together, while system tests evaluate the complete application against its requirements.
+
+A useful test has clear input data, an expected result, and no dependency on the order in which other tests run. Developers should check normal behavior as well as boundary cases: an empty string, a zero value, very large input, and invalid formatting. Test frameworks automate execution and report failures in a repeatable way.
+
+Regression testing runs existing checks after code changes. It helps ensure that a new feature or bug fix has not broken previously working behavior. Code coverage reports which statements or branches were executed during tests, but a high coverage percentage does not prove that the tests are meaningful. Effective quality assurance combines thoughtful test cases, review, automation, and feedback from real use.

@@ -1,0 +1,7 @@
+Distributed Systems and Data Consistency
+
+A distributed system consists of multiple computers or processes that communicate over a network and provide a shared service. This design can improve scalability and fault tolerance. At the same time, network messages may be delayed, lost, or delivered out of order, and an individual server may stop responding without warning.
+
+Replication stores copies of data on several nodes. It can improve availability and read performance, but updates must be coordinated. Synchronous replication may wait for acknowledgements from multiple nodes before confirming a write. Asynchronous replication responds sooner, but replicas can temporarily contain different values.
+
+A load balancer distributes incoming requests across servers. Message queues allow components to exchange tasks without requiring both sides to be active at the same moment. Retrying a request can cause duplicate work if the first response was lost. Distributed applications therefore use request identifiers, idempotent operations, timeouts, and failure detection to make communication safer.

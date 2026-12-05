@@ -1,0 +1,20 @@
+Object-oriented programming is a programming paradigm
+based on objects and classes. It helps developers
+organize software into independent components.
+
+A class describes the properties and behavior of
+its objects. Objects contain data and provide methods
+that operate on this data.
+
+Encapsulation protects internal object state from
+unnecessary external modifications. Inheritance allows
+one class to reuse and extend another class.
+
+Polymorphism enables different objects to respond
+to the same interface in different ways. Abstraction
+hides implementation details and exposes only the
+functionality required by other components.
+
+These principles make software easier to maintain,
+test, understand, and extend. Object-oriented design
+is widely used in large software projects.

@@ -1,0 +1,7 @@
+Relational Databases and Transactions
+
+A relational database stores information in tables made of rows and columns. Each table represents an entity such as a customer, order, or product. A primary key uniquely identifies a row, while a foreign key connects related records in different tables. Constraints protect data integrity by preventing invalid values and broken relationships.
+
+SQL is used to define tables, insert records, update information, and retrieve data. SELECT chooses columns, WHERE filters rows, ORDER BY sorts output, and JOIN combines related tables. An index can speed up queries that search or sort by selected columns. However, indexes consume storage and may slow down insert and update operations because the index must also be maintained.
+
+A transaction groups several operations into one logical unit. ACID properties describe atomicity, consistency, isolation, and durability. ROLLBACK cancels uncommitted changes after an error, while COMMIT makes a successful transaction permanent. Careful schema design, indexing, and transaction management help applications preserve reliable data even when concurrent requests are processed.

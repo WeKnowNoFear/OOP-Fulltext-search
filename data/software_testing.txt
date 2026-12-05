@@ -1,0 +1,20 @@
+Software testing is an important part of software
+development. It helps developers discover errors
+and verify that applications behave as expected.
+
+Unit tests check individual functions and classes.
+Integration tests verify interactions between
+different software components.
+
+A test case usually contains input data,
+an expected result, and conditions that determine
+whether the test passes or fails.
+
+GoogleTest is a popular testing framework for C++.
+It provides tools for writing assertions,
+organizing test cases, and running test suites.
+
+Automated testing makes it easier to detect
+regressions when software is modified.
+Reliable tests improve maintainability and
+increase confidence in program correctness.

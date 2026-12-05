@@ -1,0 +1,7 @@
+Cloud Computing and Infrastructure Management
+
+Cloud computing provides computing resources over a network when they are needed. Instead of buying and maintaining physical servers, an organization can rent virtual machines, storage, and managed databases. Capacity can scale with demand, and pricing is often based on measured resource consumption.
+
+Infrastructure as a Service provides virtual infrastructure. Platform as a Service offers an environment for deploying applications, while Software as a Service delivers a complete application over the internet. Containers package an application and its dependencies into a portable image. An orchestrator manages container placement, health checks, traffic distribution, and replacement of failed instances.
+
+Cloud architecture still requires backups, monitoring, and access control. Teams collect metrics and logs and configure alerts for increased latency or application errors. Designs should consider data transfer costs, regional availability, and dependence on a provider. A maintainable cloud service should be observable, secure, and recoverable when a component fails.

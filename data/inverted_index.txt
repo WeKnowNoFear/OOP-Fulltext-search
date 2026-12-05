@@ -1,0 +1,21 @@
+An inverted index is an important data structure
+used in information retrieval systems. It stores
+a mapping between terms and the documents containing
+those terms.
+
+Unlike a regular document collection, an inverted
+index makes it possible to find documents by
+their contents instead of checking every document.
+
+Each term is associated with a posting list.
+A posting contains the identifier of a document
+and additional information about the term frequency.
+
+The term frequency indicates how many times
+a particular word appears in a document.
+Document frequency indicates how many documents
+contain a particular word.
+
+Inverted indexes are widely used in full-text
+search engines because they provide efficient
+retrieval operations.

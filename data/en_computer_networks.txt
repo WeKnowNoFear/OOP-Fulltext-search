@@ -1,0 +1,7 @@
+Computer Networks and Communication Protocols
+
+A computer network allows devices to exchange information according to shared rules. Every host has a network address, and routers forward packets between networks. The TCP/IP model describes communication through several layers. The link layer transfers frames on a local network, the internet layer uses IP addresses, and the transport layer supports communication between application processes.
+
+TCP establishes a connection and provides reliable, ordered delivery. It uses acknowledgements, sequence numbers, and retransmission when data is lost. UDP does not establish a connection and has lower overhead. It is useful for voice calls, streaming media, and applications where low latency can be more important than retransmitting every packet.
+
+DNS translates domain names into IP addresses. HTTP defines requests and responses between a client and a server, while HTTPS protects the connection with TLS encryption. Network troubleshooting may involve checking reachability, routing, delay, and packet loss. Understanding protocols helps developers diagnose connection failures and build reliable network services.

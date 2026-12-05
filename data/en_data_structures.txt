@@ -1,0 +1,7 @@
+Data Structures and Information Organization
+
+Data structures define how a program stores elements and performs operations on them. An array provides constant-time access by index, but inserting an element in the middle may require shifting many values. A linked list stores nodes that contain data and a reference to another node. Insertion at a known position can be efficient, although searching by index requires linear time.
+
+A stack follows the last-in, first-out rule. A queue follows the first-in, first-out rule. A hash table computes a hash from a key and uses it to locate stored data. Average lookup, insertion, and deletion can take constant time, although collisions may reduce performance when they are handled poorly.
+
+A search tree stores keys in an ordered structure. Balanced trees limit their height and support common operations in logarithmic time. A graph contains vertices and edges and can represent roads, social relationships, or software dependencies. The right data structure depends on the expected collection size and on which operations are performed most frequently.

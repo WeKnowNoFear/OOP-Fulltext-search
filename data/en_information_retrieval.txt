@@ -1,0 +1,7 @@
+Full-Text Search and Information Retrieval
+
+A full-text search engine helps users find documents that contain terms from a query. The system first reads a collection of files, splits text into tokens, and normalizes letter case. This step is called tokenization. The engine then builds an index so that it does not need to scan every document for every new query.
+
+An inverted index is a common structure for information retrieval. It maps each term to a list of documents where that term occurs. A posting may also store term frequency, word positions, and document metadata. When a query arrives, the search engine retrieves posting lists for its terms and combines them according to the selected retrieval model.
+
+TF-IDF is one method for ranking search results. Term frequency measures how often a word appears in a document. Inverse document frequency gives more weight to terms that occur in fewer documents. Cosine similarity compares the query vector with a document vector. The resulting scores can be used to sort documents from the most relevant to the least relevant.

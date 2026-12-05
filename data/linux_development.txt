@@ -1,0 +1,22 @@
+Linux is an operating system widely used
+for software development and server applications.
+It provides a command line environment
+and many powerful development tools.
+
+The GNU Compiler Collection includes GCC,
+which supports the C and C++ programming languages.
+Make is a build automation tool that helps
+developers compile projects with multiple source files.
+
+The Linux filesystem organizes files into
+a hierarchical directory structure.
+Processes communicate through pipes, sockets,
+signals, and shared memory.
+
+The Windows Subsystem for Linux allows developers
+to run a Linux environment directly on Windows.
+Ubuntu is one of the distributions commonly
+used in WSL development environments.
+
+Developers can use Git to track source code
+changes and collaborate on software projects.

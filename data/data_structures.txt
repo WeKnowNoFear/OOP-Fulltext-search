@@ -1,0 +1,20 @@
+Data structures are fundamental components of
+computer science. They provide different ways
+to store, organize, and access information.
+
+An array stores elements in consecutive memory
+locations. A linked list consists of nodes connected
+through pointers. A stack follows the last in
+first out principle, while a queue follows the
+first in first out principle.
+
+Trees represent hierarchical relationships.
+Binary search trees provide efficient searching
+when they are properly balanced.
+
+Hash tables use hash functions to map keys
+to values. An unordered map in C++ provides
+a convenient implementation of a hash table.
+
+Choosing the correct data structure can significantly
+improve application performance and memory usage.

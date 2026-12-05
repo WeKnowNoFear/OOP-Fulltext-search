@@ -1,0 +1,19 @@
+Algorithms describe a sequence of operations used
+to solve computational problems. Different algorithms
+can solve the same problem with different efficiency.
+
+Time complexity describes how execution time grows
+with the size of the input. Space complexity describes
+the amount of additional memory required.
+
+Binary search finds an element in a sorted sequence
+using repeated division of the search interval.
+Merge sort divides data into smaller parts and
+combines the sorted results.
+
+Hash-based algorithms provide fast average lookup
+operations. Graph algorithms are used to find
+shortest paths and explore connected components.
+
+Understanding algorithm complexity helps programmers
+select appropriate solutions for large datasets.

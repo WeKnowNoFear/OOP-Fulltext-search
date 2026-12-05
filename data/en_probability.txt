@@ -1,0 +1,7 @@
+Probability Theory and Random Variables
+
+Probability theory studies random events and mathematical descriptions of uncertainty. The probability of an event is a number between zero and one. A probability of zero represents an impossible event, while a probability of one represents a certain event. For mutually exclusive events, the probability of their union is the sum of their probabilities.
+
+A random variable assigns a numeric value to each outcome of an experiment. A discrete random variable takes separate values and has a probability mass function. A continuous random variable is described by a probability density function. The probability that it falls into an interval is found by integrating the density over that interval.
+
+Expected value describes the average result over many repetitions. Variance measures how far values tend to spread around the expectation. The law of large numbers explains why the sample average of many independent observations approaches the expected value. These ideas are used in statistics, queueing models, reliability analysis, simulation, and machine learning.

@@ -1,0 +1,18 @@
+C++ is a general-purpose programming language used
+to develop a wide range of software applications.
+It provides programmers with low-level memory control
+and high-level abstractions.
+
+Modern C++ supports object-oriented programming,
+generic programming, and functional programming.
+The language includes classes, templates, inheritance,
+polymorphism, and operator overloading.
+
+The Standard Template Library provides useful
+containers and algorithms. Programmers can use vectors,
+lists, maps, sets, and unordered maps to organize data.
+
+C++ is commonly used in game development, operating
+systems, databases, and high-performance applications.
+Efficient memory management and program execution
+make C++ a popular choice for systems programming.

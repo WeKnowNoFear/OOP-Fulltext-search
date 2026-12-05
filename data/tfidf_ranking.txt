@@ -1,0 +1,22 @@
+TF-IDF is a statistical method used to estimate
+the importance of a term in a particular document
+within a collection of documents.
+
+Term frequency measures how frequently a word
+appears inside a document. Inverse document frequency
+reduces the importance of words that appear
+in many documents.
+
+A common inverse document frequency formula uses
+the logarithm of the total document count divided
+by the document frequency of a term.
+
+The TF-IDF weight combines these two measurements.
+Words that occur frequently in one document
+but rarely across the collection receive higher
+importance.
+
+Search engines can use TF-IDF weights to rank
+documents according to their relevance to a query.
+Cosine similarity can compare document vectors
+and query vectors in a multidimensional space.

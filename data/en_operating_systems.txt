@@ -1,0 +1,7 @@
+Operating Systems, Processes, and Threads
+
+An operating system manages computer hardware and provides common services to applications. It allocates processor time, memory, storage, and input or output devices. A running program is represented by a process. Each process has an address space and operating system resources, and the scheduler decides when the process can use the CPU.
+
+A thread is an execution path inside a process. Threads in the same process can share memory, which makes communication convenient but introduces synchronization problems. A mutex protects a critical section, while a semaphore can limit the number of operations that run at the same time. Incorrect synchronization may cause data races or deadlocks.
+
+On Unix-like systems, fork creates a child process. Functions from the exec family replace the current program image with another executable. Signals notify a process about events, and file descriptors represent open files, pipes, and sockets. Understanding processes, threads, and system calls is essential for systems programming and for diagnosing low-level application failures.

@@ -1,0 +1,9 @@
+build/
+*.o
+*.d
+
+*.db
+*.db-shm
+*.db-wal
+description.txt
+запросы

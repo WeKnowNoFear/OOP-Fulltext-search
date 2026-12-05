@@ -1,0 +1,22 @@
+SQLite is a lightweight relational database engine.
+It stores information in a single database file
+and does not require a separate database server.
+
+Applications can access SQLite through its C API
+or through libraries written for different
+programming languages.
+
+A relational database organizes information
+into tables consisting of rows and columns.
+Primary keys identify individual records.
+Foreign keys establish relationships between tables.
+
+SQL queries allow applications to insert, update,
+delete, and retrieve stored information.
+Indexes can improve query performance by reducing
+the amount of data that must be examined.
+
+Transactions provide a way to group several
+database operations into one atomic operation.
+If an error occurs, the application can roll
+back the transaction.

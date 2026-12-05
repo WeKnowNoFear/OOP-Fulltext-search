@@ -1,0 +1,7 @@
+Information Security and Secure Development
+
+Information security protects data and services from unauthorized access, modification, and destruction. Three common goals are confidentiality, integrity, and availability. Confidentiality limits who can read information. Integrity helps prevent unnoticed changes, while availability ensures that authorized users can access a service when needed.
+
+Authentication verifies the identity of a user or service. Authorization determines which actions that identity may perform. Passwords should be unique and stored as salted cryptographic hashes. Multi-factor authentication adds another proof of identity. Access rights should follow the principle of least privilege, so each component receives only the permissions required for its task.
+
+Encryption protects information at rest and in transit. Backups support recovery after hardware failure or an attack. Developers should validate input, use parameterized SQL statements, and keep software dependencies updated. Monitoring logs and regularly testing security controls can reveal suspicious behavior before it becomes a serious incident.
