@@ -248,7 +248,6 @@ object oriented programming
 ├── models/               # Каталог для языковых моделей 
 ├── tools/udpipe/         # Каталог для исполняемого файла UDPipe 
 ├── Makefile              # Правила сборки
-├── LEMMATIZATION.md      # Дополнительное описание лемматизации
 └── README.md             # Описание проекта и инструкция
 ```
 
